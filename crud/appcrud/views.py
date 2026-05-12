@@ -2,6 +2,9 @@ from django.shortcuts import render, redirect, get_object_or_404
 from .models import Product
 from .forms import ProductForm
 
+from django.utils.decorators import method_decorator
+from django.contrib.auth.decorators import user_passes_test
+
 
 # READ : afficher la liste des produits
 def home(request):
